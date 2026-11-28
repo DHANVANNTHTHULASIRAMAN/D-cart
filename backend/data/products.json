@@ -1,0 +1,2202 @@
+[
+  {
+    "name": "Samsung Galaxy S24 Ultra 5G",
+    "price": 129999,
+    "description": "Flagship smartphone with Snapdragon 8 Gen 3, 200MP quad camera, and built-in S Pen.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/1.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Amazon",
+    "stock": 50,
+    "discount": 12,
+    "numOfReviews": 4057,
+    "sold": 1908,
+    "specifications": {
+      "Network": "5G",
+      "RAM / Storage": "12 GB / 256 GB",
+      "Display": "6.8-inch QHD+ AMOLED"
+    }
+  },
+  {
+    "name": "OnePlus 12R 5G",
+    "price": 39999,
+    "description": "Fast and smooth 5G smartphone powered by Snapdragon 8 Gen 2 with 100W SUPERVOOC charging.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/2.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Flipkart",
+    "stock": 46,
+    "discount": 40,
+    "numOfReviews": 1469,
+    "sold": 4917,
+    "specifications": {
+      "Network": "5G",
+      "Battery": "5500 mAh",
+      "Charging": "100W Fast Charging"
+    }
+  },
+  {
+    "name": "iQOO Neo 9 Pro 5G",
+    "price": 35999,
+    "description": "High-performance gaming smartphone with dual-chip power and 144Hz LTPO AMOLED display.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/3.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Reliance Digital",
+    "stock": 4,
+    "discount": 5,
+    "numOfReviews": 3627,
+    "sold": 1985,
+    "specifications": {
+      "Network": "5G",
+      "Processor": "Snapdragon 8 Gen 2",
+      "Refresh Rate": "144 Hz"
+    }
+  },
+  {
+    "name": "Redmi Note 13 Pro+ 5G",
+    "price": 31999,
+    "description": "Curved AMOLED display smartphone featuring a 200MP OIS main camera and IP68 dust/water resistance.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/4.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Amazon",
+    "stock": 48,
+    "discount": 35,
+    "numOfReviews": 6918,
+    "sold": 1885,
+    "specifications": {
+      "Network": "5G",
+      "Camera": "200 MP OIS",
+      "Protection": "IP68"
+    }
+  },
+  {
+    "name": "Realme Narzo 70 Pro 5G",
+    "price": 19999,
+    "description": "Mid-range 5G smartphone with Sony IMX890 OIS camera and Air Gesture controls.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/5.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Reliance Digital",
+    "stock": 3,
+    "discount": 8,
+    "numOfReviews": 6969,
+    "sold": 2867,
+    "specifications": {
+      "Network": "5G",
+      "Camera": "50 MP Sony IMX890",
+      "Charging": "67W"
+    }
+  },
+  {
+    "name": "Apple iPhone 15",
+    "price": 69900,
+    "description": "Dynamic Island, 48MP main camera, A16 Bionic chip, and durable color-infused glass and aluminum design.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/6.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Croma",
+    "stock": 16,
+    "discount": 15,
+    "numOfReviews": 1719,
+    "sold": 839,
+    "specifications": {
+      "Network": "5G",
+      "Processor": "A16 Bionic",
+      "Storage": "128 GB"
+    }
+  },
+  {
+    "name": "Vivo V30 Pro 5G",
+    "price": 41999,
+    "description": "ZEISS professional portrait camera system with Aura Light and ultra-slim 3D curved display.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/7.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Reliance Digital",
+    "stock": 25,
+    "discount": 15,
+    "numOfReviews": 4378,
+    "sold": 435,
+    "specifications": {
+      "Network": "5G",
+      "Camera": "50 MP ZEISS Triple",
+      "Thickness": "7.45 mm"
+    }
+  },
+  {
+    "name": "Nothing Phone (2a) 5G",
+    "price": 23999,
+    "description": "Unique transparent design with Glyph Interface, Dimensity 7200 Pro processor, and clean Nothing OS.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/8.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Reliance Digital",
+    "stock": 27,
+    "discount": 5,
+    "numOfReviews": 4848,
+    "sold": 3042,
+    "specifications": {
+      "Network": "5G",
+      "Interface": "Glyph LED",
+      "RAM / Storage": "8 GB / 128 GB"
+    }
+  },
+  {
+    "name": "Motorola Edge 50 Fusion 5G",
+    "price": 22999,
+    "description": "144Hz pOLED endless edge display with IP68 underwater protection and 68W TurboPower charger.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/9.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Flipkart",
+    "stock": 5,
+    "discount": 35,
+    "numOfReviews": 3778,
+    "sold": 2450,
+    "specifications": {
+      "Network": "5G",
+      "Display": "144 Hz pOLED",
+      "Protection": "IP68"
+    }
+  },
+  {
+    "name": "Google Pixel 8a",
+    "price": 52999,
+    "description": "Google Tensor G3 powered smartphone with Best Take, Magic Editor, and 7 years of security updates.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/10.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Amazon",
+    "stock": 9,
+    "discount": 18,
+    "numOfReviews": 4599,
+    "sold": 3794,
+    "specifications": {
+      "Network": "5G",
+      "Processor": "Google Tensor G3",
+      "Camera": "64 MP Dual"
+    }
+  },
+  {
+    "name": "POCO X6 Pro 5G",
+    "price": 25999,
+    "description": "Powered by MediaTek Dimensity 8300-Ultra with WildBoost Optimization 2.0 for heavy gaming.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/11.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Croma",
+    "stock": 26,
+    "discount": 15,
+    "numOfReviews": 3477,
+    "sold": 2267,
+    "specifications": {
+      "Network": "5G",
+      "Processor": "Dimensity 8300-Ultra",
+      "Display": "1.5K 120Hz AMOLED"
+    }
+  },
+  {
+    "name": "Samsung Galaxy M35 5G",
+    "price": 18999,
+    "description": "Monster 6000mAh battery with Corning Gorilla Glass Victus+ and 120Hz Super AMOLED display.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/12.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Amazon",
+    "stock": 37,
+    "discount": 40,
+    "numOfReviews": 4055,
+    "sold": 1418,
+    "specifications": {
+      "Network": "5G",
+      "Battery": "6000 mAh",
+      "Display": "120 Hz Super AMOLED"
+    }
+  },
+  {
+    "name": "OPPO Reno 11 Pro 5G",
+    "price": 37999,
+    "description": "Telephoto portrait camera with 80W SUPERVOOC flash charge and ColorOS 14.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/13.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Reliance Digital",
+    "stock": 20,
+    "discount": 35,
+    "numOfReviews": 3643,
+    "sold": 2736,
+    "specifications": {
+      "Network": "5G",
+      "Charging": "80W SUPERVOOC",
+      "Camera": "32 MP Telephoto"
+    }
+  },
+  {
+    "name": "OnePlus Nord CE 4 5G",
+    "price": 24999,
+    "description": "Snapdragon 7 Gen 3 processor with 5500mAh battery and Aqua Touch AMOLED display.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/14.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Amazon",
+    "stock": 5,
+    "discount": 15,
+    "numOfReviews": 6617,
+    "sold": 2273,
+    "specifications": {
+      "Network": "5G",
+      "Processor": "Snapdragon 7 Gen 3",
+      "Battery": "5500 mAh"
+    }
+  },
+  {
+    "name": "Xiaomi 14 CIVI 5G",
+    "price": 42999,
+    "description": "Co-engineered with Leica optics, floating quad-curve display, and Snapdragon 8s Gen 3.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/15.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Amazon",
+    "stock": 39,
+    "discount": 40,
+    "numOfReviews": 5200,
+    "sold": 1821,
+    "specifications": {
+      "Network": "5G",
+      "Optics": "Leica Summilux",
+      "Processor": "Snapdragon 8s Gen 3"
+    }
+  },
+  {
+    "name": "HP Pavilion 15 Laptop",
+    "price": 62990,
+    "description": "13th Gen Intel Core i5-1335U, 16GB DDR4 RAM, 512GB NVMe SSD, 15.6-inch FHD micro-edge anti-glare display.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/16.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Reliance Digital",
+    "stock": 44,
+    "discount": 20,
+    "numOfReviews": 2385,
+    "sold": 2249,
+    "specifications": {
+      "Processor": "Intel Core i5-1335U",
+      "RAM / Storage": "16 GB / 512 GB SSD",
+      "OS": "Windows 11 Home"
+    }
+  },
+  {
+    "name": "Apple MacBook Air M2",
+    "price": 99900,
+    "description": "Strikingly thin 13.6-inch Liquid Retina display, Apple M2 chip with 8-core CPU, 8GB unified memory, 256GB SSD.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/17.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Flipkart",
+    "stock": 50,
+    "discount": 25,
+    "numOfReviews": 4349,
+    "sold": 4868,
+    "specifications": {
+      "Processor": "Apple M2",
+      "Display": "13.6-inch Liquid Retina",
+      "Weight": "1.24 kg"
+    }
+  },
+  {
+    "name": "ASUS TUF Gaming F15",
+    "price": 67990,
+    "description": "Intel Core i5-11400H, NVIDIA GeForce RTX 3050 4GB GDDR6, 16GB RAM, 512GB SSD, 144Hz FHD display.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/18.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Reliance Digital",
+    "stock": 26,
+    "discount": 10,
+    "numOfReviews": 2311,
+    "sold": 4254,
+    "specifications": {
+      "Processor": "Intel Core i5-11400H",
+      "Graphics": "RTX 3050 4GB",
+      "Refresh Rate": "144 Hz"
+    }
+  },
+  {
+    "name": "Acer Aspire Lite",
+    "price": 36990,
+    "description": "AMD Ryzen 5 5500U hexa-core processor, 16GB RAM, 512GB SSD, metal body thin and light laptop.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/19.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Reliance Digital",
+    "stock": 6,
+    "discount": 5,
+    "numOfReviews": 2549,
+    "sold": 1390,
+    "specifications": {
+      "Processor": "AMD Ryzen 5 5500U",
+      "RAM / Storage": "16 GB / 512 GB SSD",
+      "Body": "Metal Chassis"
+    }
+  },
+  {
+    "name": "Lenovo LOQ Gaming Laptop",
+    "price": 74990,
+    "description": "12th Gen Intel Core i5-12450HX, NVIDIA RTX 4050 6GB, 16GB DDR5 RAM, 512GB SSD, 100% sRGB display.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/20.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Reliance Digital",
+    "stock": 27,
+    "discount": 18,
+    "numOfReviews": 7713,
+    "sold": 4414,
+    "specifications": {
+      "Processor": "Intel Core i5-12450HX",
+      "Graphics": "RTX 4050 6GB",
+      "RAM": "16 GB DDR5"
+    }
+  },
+  {
+    "name": "Dell Vostro 3520 Laptop",
+    "price": 45990,
+    "description": "12th Gen Intel Core i5-1235U, 8GB RAM, 512GB SSD, 15.6-inch FHD 120Hz display, Windows 11 + MS Office.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/21.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Croma",
+    "stock": 46,
+    "discount": 40,
+    "numOfReviews": 1921,
+    "sold": 4478,
+    "specifications": {
+      "Processor": "Intel Core i5-1235U",
+      "Display": "120 Hz FHD",
+      "Software": "Win 11 + Office 2021"
+    }
+  },
+  {
+    "name": "MSI Modern 14 Laptop",
+    "price": 41990,
+    "description": "Ultra-light 1.4kg business and productivity laptop with Intel Core i5-1235U and backlit keyboard.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/22.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Croma",
+    "stock": 10,
+    "discount": 12,
+    "numOfReviews": 7168,
+    "sold": 1375,
+    "specifications": {
+      "Processor": "Intel Core i5-1235U",
+      "Weight": "1.4 kg",
+      "Keyboard": "Backlit"
+    }
+  },
+  {
+    "name": "ASUS Vivobook S 15 OLED",
+    "price": 78990,
+    "description": "15.6-inch 2.8K 120Hz OLED display, Intel Core Evo i5-13500H, 16GB LPDDR5 RAM, 512GB SSD.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/23.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Reliance Digital",
+    "stock": 49,
+    "discount": 40,
+    "numOfReviews": 4360,
+    "sold": 4180,
+    "specifications": {
+      "Display": "15.6-inch 2.8K OLED",
+      "Processor": "Intel Core i5-13500H",
+      "Certification": "Intel Evo"
+    }
+  },
+  {
+    "name": "HP Victus Gaming Laptop",
+    "price": 64990,
+    "description": "AMD Ryzen 5 7535HS, NVIDIA GeForce RTX 2050, 16GB DDR5 RAM, 512GB SSD, 144Hz IPS display.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/24.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Flipkart",
+    "stock": 43,
+    "discount": 12,
+    "numOfReviews": 8362,
+    "sold": 1709,
+    "specifications": {
+      "Processor": "AMD Ryzen 5 7535HS",
+      "Graphics": "RTX 2050 4GB",
+      "Display": "144 Hz IPS"
+    }
+  },
+  {
+    "name": "Lenovo ThinkBook 15 G5",
+    "price": 52990,
+    "description": "Business-grade laptop with AMD Ryzen 7 7730U, fingerprint reader, 16GB RAM, and 512GB SSD.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/25.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Flipkart",
+    "stock": 13,
+    "discount": 25,
+    "numOfReviews": 54,
+    "sold": 4986,
+    "specifications": {
+      "Processor": "AMD Ryzen 7 7730U",
+      "Security": "Fingerprint Reader",
+      "RAM": "16 GB"
+    }
+  },
+  {
+    "name": "Samsung Galaxy Book4",
+    "price": 65990,
+    "description": "Intel Core 5 120U processor, full metal body, 15.6-inch FHD display, seamless Galaxy ecosystem connectivity.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/26.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Croma",
+    "stock": 4,
+    "discount": 5,
+    "numOfReviews": 5992,
+    "sold": 2599,
+    "specifications": {
+      "Processor": "Intel Core 5 120U",
+      "Build": "Full Metal",
+      "Weight": "1.55 kg"
+    }
+  },
+  {
+    "name": "Dell Inspiron 14 2-in-1",
+    "price": 72990,
+    "description": "Convertible touchscreen laptop with 13th Gen Intel Core i5, 16GB RAM, 512GB SSD, and active stylus support.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/27.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Flipkart",
+    "stock": 18,
+    "discount": 30,
+    "numOfReviews": 1335,
+    "sold": 781,
+    "specifications": {
+      "Form Factor": "360° 2-in-1 Touch",
+      "Processor": "Intel Core i5-1335U",
+      "Storage": "512 GB SSD"
+    }
+  },
+  {
+    "name": "Acer Nitro V Gaming Laptop",
+    "price": 76990,
+    "description": "13th Gen Intel Core i5-13420H, RTX 4050 6GB Graphics, 16GB DDR5, 512GB Gen4 SSD, Thunderbolt 4.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/28.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Reliance Digital",
+    "stock": 37,
+    "discount": 8,
+    "numOfReviews": 2148,
+    "sold": 3973,
+    "specifications": {
+      "Processor": "Intel Core i5-13420H",
+      "Graphics": "RTX 4050 6GB",
+      "Port": "Thunderbolt 4"
+    }
+  },
+  {
+    "name": "ASUS Chromebook Plus CX34",
+    "price": 32990,
+    "description": "Intel Core i3-1215U, 8GB RAM, 128GB UFS storage, 14-inch FHD anti-glare display with ChromeOS.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/29.jpg"
+      }
+    ],
+    "category": "Laptops",
+    "seller": "Flipkart",
+    "stock": 36,
+    "discount": 30,
+    "numOfReviews": 6977,
+    "sold": 1815,
+    "specifications": {
+      "OS": "ChromeOS",
+      "Processor": "Intel Core i3-1215U",
+      "RAM": "8 GB"
+    }
+  },
+  {
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "price": 26990,
+    "description": "Industry-leading noise cancellation with 8 microphones, Auto NC Optimizer, and 30-hour battery life.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/30.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Flipkart",
+    "stock": 28,
+    "discount": 35,
+    "numOfReviews": 6163,
+    "sold": 3668,
+    "specifications": {
+      "Noise Cancellation": "Active (ANC)",
+      "Battery": "30 Hours",
+      "Connectivity": "Bluetooth 5.2 Multipoint"
+    }
+  },
+  {
+    "name": " boAt Rockerz 450 Bluetooth Headphones",
+    "price": 1499,
+    "description": "40mm dynamic drivers, padded ear cushions, up to 15 hours playback, and dual pairing mode.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/31.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Ebay",
+    "stock": 18,
+    "discount": 10,
+    "numOfReviews": 1094,
+    "sold": 2849,
+    "specifications": {
+      "Driver Size": "40 mm",
+      "Playtime": "15 Hours",
+      "Connectivity": "Bluetooth + AUX"
+    }
+  },
+  {
+    "name": "JBL Tune 770NC Wireless Over-Ear",
+    "price": 5999,
+    "description": "Adaptive Noise Cancelling with Smart Ambient, JBL Pure Bass sound, and up to 70 hours battery life.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/32.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Amazon",
+    "stock": 40,
+    "discount": 10,
+    "numOfReviews": 162,
+    "sold": 661,
+    "specifications": {
+      "Noise Cancellation": "Adaptive ANC",
+      "Playtime": "70 Hours",
+      "Sound": "JBL Pure Bass"
+    }
+  },
+  {
+    "name": "Apple AirPods Pro (2nd Gen)",
+    "price": 24900,
+    "description": "H2 chip powered Active Noise Cancellation, Adaptive Transparency, Personalized Spatial Audio, USB-C MagSafe case.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/33.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Amazon",
+    "stock": 7,
+    "discount": 0,
+    "numOfReviews": 5458,
+    "sold": 660,
+    "specifications": {
+      "Chip": "Apple H2",
+      "Charging": "USB-C / MagSafe",
+      "Water Resistance": "IP54"
+    }
+  },
+  {
+    "name": "OnePlus Buds 3 TWS Earbuds",
+    "price": 5499,
+    "description": "Dual dynamic drivers (10.4mm + 6mm), 49dB adaptive noise cancellation, and LHDC 5.0 Hi-Res audio.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/34.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Flipkart",
+    "stock": 45,
+    "discount": 20,
+    "numOfReviews": 3555,
+    "sold": 4497,
+    "specifications": {
+      "ANC": "Up to 49 dB",
+      "Drivers": "Dual Dynamic",
+      "Playtime": "44 Hours"
+    }
+  },
+  {
+    "name": "Sennheiser Accentum Plus Wireless",
+    "price": 14990,
+    "description": "Hybrid adaptive ANC, 50-hour battery life, touch controls, and customisable 5-band equalizer.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/35.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Flipkart",
+    "stock": 18,
+    "discount": 20,
+    "numOfReviews": 6714,
+    "sold": 1639,
+    "specifications": {
+      "Playtime": "50 Hours",
+      "ANC": "Hybrid Adaptive",
+      "Controls": "Touch Interface"
+    }
+  },
+  {
+    "name": "Realme Buds Air 6 Pro",
+    "price": 4999,
+    "description": "Coaxial dual drivers, 50dB smart active noise cancellation, 360-degree spatial audio effect, 40hrs playback.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/36.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Amazon",
+    "stock": 45,
+    "discount": 18,
+    "numOfReviews": 5849,
+    "sold": 3549,
+    "specifications": {
+      "ANC": "50 dB",
+      "Drivers": "11mm + 6mm Coaxial",
+      "Playtime": "40 Hours"
+    }
+  },
+  {
+    "name": "Bose QuietComfort Ultra Headphones",
+    "price": 35900,
+    "description": "Breakthrough spatialized audio, world-class noise cancellation, CustomTune technology, 24-hour battery.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/37.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Ebay",
+    "stock": 49,
+    "discount": 0,
+    "numOfReviews": 1657,
+    "sold": 576,
+    "specifications": {
+      "Audio": "Bose Immersive Audio",
+      "ANC": "CustomTune ANC",
+      "Playtime": "24 Hours"
+    }
+  },
+  {
+    "name": "Noise Buds VS104 Truly Wireless",
+    "price": 1199,
+    "description": "Up to 45 hours playtime, Quad Mic with ENC, Instacharge (10 mins = 200 mins), and 13mm drivers.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/38.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Ebay",
+    "stock": 9,
+    "discount": 10,
+    "numOfReviews": 3184,
+    "sold": 1638,
+    "specifications": {
+      "Playtime": "45 Hours",
+      "Mic": "Quad Mic ENC",
+      "Driver": "13 mm"
+    }
+  },
+  {
+    "name": "Boult Audio Z40 Pro TWS",
+    "price": 1299,
+    "description": "100 hours total playtime, Quad Mic ENC, 45ms ultra-low latency gaming mode, and rubberized grip case.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/39.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Ebay",
+    "stock": 30,
+    "discount": 8,
+    "numOfReviews": 4608,
+    "sold": 3869,
+    "specifications": {
+      "Playtime": "100 Hours",
+      "Latency": "45 ms",
+      "Bluetooth": "5.3"
+    }
+  },
+  {
+    "name": "Sony WF-C700N Noise Cancelling Earbuds",
+    "price": 7990,
+    "description": "Compact, lightweight ergonomic design with Digital Noise Cancellation and DSEE sound enhancement.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/40.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Flipkart",
+    "stock": 31,
+    "discount": 25,
+    "numOfReviews": 1649,
+    "sold": 494,
+    "specifications": {
+      "Weight": "4.6g per earbud",
+      "ANC": "Digital NC",
+      "Water Resistance": "IPX4"
+    }
+  },
+  {
+    "name": "JBL Quantum 100 Wired Gaming Headset",
+    "price": 2199,
+    "description": "Detachable voice focus directional boom mic, memory foam cushions, and JBL QuantumSOUND Signature.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/41.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Amazon",
+    "stock": 18,
+    "discount": 8,
+    "numOfReviews": 6703,
+    "sold": 4058,
+    "specifications": {
+      "Type": "Wired 3.5mm",
+      "Mic": "Detachable Boom",
+      "Compatibility": "PC / Console / Mobile"
+    }
+  },
+  {
+    "name": "Nothing Ear (a) Wireless Earbuds",
+    "price": 7999,
+    "description": "45dB smart active noise cancellation, ChatGPT integration, Hi-Res LDAC audio, and 42.5 hours battery.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/42.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Ebay",
+    "stock": 28,
+    "discount": 0,
+    "numOfReviews": 2742,
+    "sold": 3184,
+    "specifications": {
+      "ANC": "45 dB",
+      "Codec": "LDAC Hi-Res",
+      "Playtime": "42.5 Hours"
+    }
+  },
+  {
+    "name": "Marshall Major IV On-Ear Headphones",
+    "price": 11999,
+    "description": "80+ solid hours of wireless playtime, wireless charging capability, and multi-directional control knob.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/43.jpg"
+      }
+    ],
+    "category": "Headphones",
+    "seller": "Amazon",
+    "stock": 19,
+    "discount": 20,
+    "numOfReviews": 4718,
+    "sold": 3545,
+    "specifications": {
+      "Playtime": "80+ Hours",
+      "Charging": "Wireless + USB-C",
+      "Design": "Collapsible"
+    }
+  },
+  {
+    "name": "Noise ColorFit Pro 5 Smart Watch",
+    "price": 3999,
+    "description": "1.85-inch AMOLED display, Bluetooth calling, functional crown, SOS technology, and 100+ sports modes.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/44.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Ebay",
+    "stock": 15,
+    "discount": 12,
+    "numOfReviews": 3611,
+    "sold": 559,
+    "specifications": {
+      "Display": "1.85-inch AMOLED",
+      "Calling": "Bluetooth Calling",
+      "Waterproof": "IP68"
+    }
+  },
+  {
+    "name": "Apple Watch SE (2nd Gen) GPS 44mm",
+    "price": 29900,
+    "description": "Retina LTPO OLED display, Crash Detection, heart rate notifications, swimproof design, and S8 SiP.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/45.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Amazon",
+    "stock": 6,
+    "discount": 0,
+    "numOfReviews": 7856,
+    "sold": 4199,
+    "specifications": {
+      "Display": "Retina OLED",
+      "Water Resistance": "50m Swimproof",
+      "Features": "Crash Detection"
+    }
+  },
+  {
+    "name": "Samsung Galaxy Watch 6 LTE (44mm)",
+    "price": 26999,
+    "description": "Sapphire Crystal glass, personalized heart rate zones, advanced sleep coaching, and body composition analysis.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/46.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Flipkart",
+    "stock": 35,
+    "discount": 5,
+    "numOfReviews": 3089,
+    "sold": 641,
+    "specifications": {
+      "Connectivity": "LTE + Bluetooth",
+      "Glass": "Sapphire Crystal",
+      "Sensor": "BioActive Sensor"
+    }
+  },
+  {
+    "name": "boAt Wave Call 2 Smart Watch",
+    "price": 1299,
+    "description": "1.83-inch HD display, advanced Bluetooth calling with AI noise cancellation, 700+ active modes.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/47.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Amazon",
+    "stock": 28,
+    "discount": 5,
+    "numOfReviews": 4078,
+    "sold": 4822,
+    "specifications": {
+      "Display": "1.83-inch HD",
+      "Calling": "BT Calling",
+      "Watch Faces": "1000+ Cloud"
+    }
+  },
+  {
+    "name": "Amazfit Active Smart Watch",
+    "price": 12999,
+    "description": "1.75-inch HD AMOLED display, Zepp Coach AI training guidance, offline music storage, 14-day battery life.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/48.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Amazon",
+    "stock": 29,
+    "discount": 35,
+    "numOfReviews": 5228,
+    "sold": 2216,
+    "specifications": {
+      "Display": "1.75-inch AMOLED",
+      "Battery": "14 Days",
+      "GPS": "5 Satellite Systems"
+    }
+  },
+  {
+    "name": "Mi 20000mAh Power Bank 3i",
+    "price": 2149,
+    "description": "Triple port output, 18W fast charging support, lithium polymer battery with 12-layer advanced chip protection.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/49.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Flipkart",
+    "stock": 18,
+    "discount": 12,
+    "numOfReviews": 6529,
+    "sold": 1152,
+    "specifications": {
+      "Capacity": "20000 mAh",
+      "Output": "18W Fast Charge",
+      "Ports": "Dual USB-A + USB-C"
+    }
+  },
+  {
+    "name": "Logitech MX Master 3S Wireless Mouse",
+    "price": 8995,
+    "description": "8K DPI Any-Surface tracking, Quiet Clicks, MagSpeed electromagnetic scrolling, USB-C rechargeable.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/50.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Tata CLiQ",
+    "stock": 23,
+    "discount": 5,
+    "numOfReviews": 197,
+    "sold": 3834,
+    "specifications": {
+      "DPI": "8000 DPI",
+      "Scrolling": "MagSpeed",
+      "Connectivity": "Bluetooth / Logi Bolt"
+    }
+  },
+  {
+    "name": "Spigen Rugged Armor Back Cover for iPhone 15",
+    "price": 1399,
+    "description": "Flexible TPU case with carbon fiber detailing, Air Cushion Technology for drop protection, raised bezels.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/51.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Amazon",
+    "stock": 37,
+    "discount": 10,
+    "numOfReviews": 8333,
+    "sold": 2252,
+    "specifications": {
+      "Material": "Flexible TPU",
+      "Protection": "Military-Grade Air Cushion",
+      "Compatibility": "MagSafe Compatible"
+    }
+  },
+  {
+    "name": "SanDisk Extreme 1TB Portable SSD",
+    "price": 9499,
+    "description": "Up to 1050MB/s read speeds, IP65 water and dust resistance, up to 3-meter drop protection.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/52.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Flipkart",
+    "stock": 7,
+    "discount": 10,
+    "numOfReviews": 6099,
+    "sold": 2414,
+    "specifications": {
+      "Capacity": "1 TB",
+      "Read Speed": "1050 MB/s",
+      "Durability": "IP65"
+    }
+  },
+  {
+    "name": "Portronics Konnect L 60W USB-C Cable",
+    "price": 299,
+    "description": "Braided fast charging and data sync cable, 1.2 meter tangle-free length, aluminum alloy connectors.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/53.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Flipkart",
+    "stock": 37,
+    "discount": 40,
+    "numOfReviews": 5001,
+    "sold": 4413,
+    "specifications": {
+      "Power": "60W PD",
+      "Length": "1.2 Meters",
+      "Material": "Nylon Braided"
+    }
+  },
+  {
+    "name": "Apple 20W USB-C Power Adapter",
+    "price": 1699,
+    "description": "Fast, efficient charging at home, in the office, or on the go for iPhone and iPad models.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/54.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Amazon",
+    "stock": 45,
+    "discount": 5,
+    "numOfReviews": 2245,
+    "sold": 2246,
+    "specifications": {
+      "Output": "20W USB-C",
+      "Compatibility": "iPhone / iPad",
+      "Pin Type": "Indian 2-Pin"
+    }
+  },
+  {
+    "name": "Fire-Boltt Phoenix Pro Smart Watch",
+    "price": 1499,
+    "description": "1.39-inch round HD display, metal shockproof body, Bluetooth calling, SpO2 & heart rate monitoring.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/55.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Amazon",
+    "stock": 50,
+    "discount": 25,
+    "numOfReviews": 2591,
+    "sold": 2311,
+    "specifications": {
+      "Display": "1.39-inch Round HD",
+      "Body": "Metal Alloy",
+      "Sports Modes": "120+"
+    }
+  },
+  {
+    "name": "Anker 335 67W GaN 3-Port Charger",
+    "price": 3499,
+    "description": "Compact GaN fast charger with 2 USB-C and 1 USB-A ports, ActiveShield 2.0 temperature monitoring.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/56.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Tata CLiQ",
+    "stock": 48,
+    "discount": 15,
+    "numOfReviews": 3380,
+    "sold": 2242,
+    "specifications": {
+      "Total Output": "67W",
+      "Ports": "2x USB-C, 1x USB-A",
+      "Technology": "GaN"
+    }
+  },
+  {
+    "name": "Belkin BoostCharge Pro 3-in-1 Wireless Stand",
+    "price": 11999,
+    "description": "Official MagSafe 15W fast wireless charging stand for iPhone, Apple Watch, and AirPods.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/57.jpg"
+      }
+    ],
+    "category": "Accessories",
+    "seller": "Ebay",
+    "stock": 6,
+    "discount": 5,
+    "numOfReviews": 6984,
+    "sold": 2346,
+    "specifications": {
+      "Charging": "15W MagSafe",
+      "Devices": "3-in-1 Simultaneous",
+      "Color": "Black"
+    }
+  },
+  {
+    "name": "Nivia Storm Football (Size 5)",
+    "price": 599,
+    "description": "Rubberized moulded football suitable for hard ground and grass surfaces, high air retention butyl bladder.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/58.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Amazon",
+    "stock": 24,
+    "discount": 8,
+    "numOfReviews": 4336,
+    "sold": 1403,
+    "specifications": {
+      "Size": "5",
+      "Material": "Rubberized Moulded",
+      "Surface": "Hard & Grass"
+    }
+  },
+  {
+    "name": "Yonex Nanoray Light 18i Badminton Racquet",
+    "price": 1890,
+    "description": "Full graphite lightweight racquet (77g), isometric head shape, high tension support up to 30 lbs.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/59.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Ebay",
+    "stock": 38,
+    "discount": 0,
+    "numOfReviews": 1877,
+    "sold": 696,
+    "specifications": {
+      "Weight": "5U (77g)",
+      "Material": "Full Graphite",
+      "Max Tension": "30 lbs"
+    }
+  },
+  {
+    "name": "SG RSD Spark Kashmir Willow Cricket Bat",
+    "price": 2499,
+    "description": "Handcrafted Kashmir willow bat with traditional bow, Singapore cane handle, and protective toe guard.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/60.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Flipkart",
+    "stock": 26,
+    "discount": 30,
+    "numOfReviews": 2471,
+    "sold": 3600,
+    "specifications": {
+      "Willow": "Kashmir Willow",
+      "Size": "Short Handle (SH)",
+      "Handle": "Singapore Cane"
+    }
+  },
+  {
+    "name": "Boldfit Adjustable Hand Grip Strengthener",
+    "price": 299,
+    "description": "Adjustable resistance from 10kg to 60kg with built-in mechanical rep counter and anti-slip rubber grip.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/61.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Flipkart",
+    "stock": 22,
+    "discount": 15,
+    "numOfReviews": 698,
+    "sold": 3011,
+    "specifications": {
+      "Resistance": "10 kg - 60 kg",
+      "Feature": "Built-in Counter",
+      "Material": "Stainless Steel Spring"
+    }
+  },
+  {
+    "name": "Adidas Men's Duramo SL Running Shoes",
+    "price": 3499,
+    "description": "Lightweight mesh upper with Lightmotion midsole cushioning and durable Adiwear outsole for road running.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/62.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Flipkart",
+    "stock": 45,
+    "discount": 5,
+    "numOfReviews": 5839,
+    "sold": 4666,
+    "specifications": {
+      "Type": "Running Shoes",
+      "Midsole": "Lightmotion",
+      "Closure": "Lace-Up"
+    }
+  },
+  {
+    "name": "Puma Men's Velocity Nitro 2 Running Shoes",
+    "price": 6499,
+    "description": "NITRO foam-injected midsole for superior responsiveness and PUMAGRIP high-traction rubber outsole.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/63.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Ebay",
+    "stock": 18,
+    "discount": 8,
+    "numOfReviews": 2945,
+    "sold": 3457,
+    "specifications": {
+      "Cushioning": "NITRO Foam",
+      "Outsole": "PUMAGRIP",
+      "Usage": "Daily Road Running"
+    }
+  },
+  {
+    "name": "Cosco Rio Volleyball (Size 4)",
+    "price": 649,
+    "description": "Soft synthetic leather pasted volleyball with nylon winding and butyl bladder for indoor/outdoor play.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/64.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Amazon",
+    "stock": 50,
+    "discount": 15,
+    "numOfReviews": 6790,
+    "sold": 2112,
+    "specifications": {
+      "Size": "4",
+      "Material": "Synthetic Leather",
+      "Construction": "Pasted"
+    }
+  },
+  {
+    "name": "Strauss Anti-Skid Yoga Mat (6mm)",
+    "price": 799,
+    "description": "High-density EVA foam mat with dual-sided non-slip texture and complimentary carrying strap.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/65.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Tata CLiQ",
+    "stock": 47,
+    "discount": 5,
+    "numOfReviews": 6312,
+    "sold": 397,
+    "specifications": {
+      "Thickness": "6 mm",
+      "Material": "EVA Foam",
+      "Dimensions": "183 x 61 cm"
+    }
+  },
+  {
+    "name": "Kore PVC 20 Kg Home Gym Dumbbell Set",
+    "price": 1499,
+    "description": "Complete home fitness kit with PVC weight plates, 3ft curl rod, two 14-inch dumbbell rods, and locks.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/66.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Ebay",
+    "stock": 15,
+    "discount": 20,
+    "numOfReviews": 5773,
+    "sold": 2580,
+    "specifications": {
+      "Total Weight": "20 kg",
+      "Material": "PVC Filled",
+      "Includes": "Curl Rod + Dumbbell Rods"
+    }
+  },
+  {
+    "name": "Decathlon Kipsta F100 Shin Guards",
+    "price": 499,
+    "description": "Lightweight football shin pads with EVA foam backing and dual elastic hook-and-loop straps.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/67.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Flipkart",
+    "stock": 4,
+    "discount": 35,
+    "numOfReviews": 3209,
+    "sold": 3344,
+    "specifications": {
+      "Sport": "Football",
+      "Padding": "EVA Foam",
+      "Straps": "Dual Velcro"
+    }
+  },
+  {
+    "name": "Speedo Biofuse 2.0 Swimming Goggles",
+    "price": 1599,
+    "description": "Flexible super-soft seals, anti-fog coated wide-vision lenses, and push-button strap adjustment.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/68.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Tata CLiQ",
+    "stock": 7,
+    "discount": 12,
+    "numOfReviews": 5798,
+    "sold": 4253,
+    "specifications": {
+      "Lens": "Anti-Fog UV Protection",
+      "Fit": "Biofuse Flexible",
+      "Usage": "Indoor/Outdoor Pool"
+    }
+  },
+  {
+    "name": "Spalding TF-150 Outdoor Basketball (Size 7)",
+    "price": 1099,
+    "description": "Durable performance rubber cover designed for rough outdoor concrete and asphalt courts.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/69.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Ebay",
+    "stock": 4,
+    "discount": 5,
+    "numOfReviews": 4324,
+    "sold": 1542,
+    "specifications": {
+      "Size": "7",
+      "Material": "Performance Rubber",
+      "Court Type": "Outdoor"
+    }
+  },
+  {
+    "name": "Nike Men's Downshifter 13 Running Shoes",
+    "price": 3995,
+    "description": "Breathable sandwich mesh upper, revamped internal fit band, and sustainable Nike Grind rubber outsole.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/70.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Tata CLiQ",
+    "stock": 9,
+    "discount": 30,
+    "numOfReviews": 7164,
+    "sold": 2911,
+    "specifications": {
+      "Type": "Running Shoes",
+      "Upper": "Breathable Mesh",
+      "Outsole": "Nike Grind Rubber"
+    }
+  },
+  {
+    "name": "Cockatoo Skipping Rope with Ball Bearings",
+    "price": 349,
+    "description": "Tangle-free braided steel wire cable coated with PVC, ergonomic foam handles, adjustable 3m length.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/71.jpg"
+      }
+    ],
+    "category": "Sports",
+    "seller": "Tata CLiQ",
+    "stock": 41,
+    "discount": 25,
+    "numOfReviews": 1939,
+    "sold": 3235,
+    "specifications": {
+      "Length": "3 Meters (Adjustable)",
+      "Mechanism": "360° Ball Bearings",
+      "Cable": "PVC Coated Steel"
+    }
+  },
+  {
+    "name": "LG 1.5 Ton 5 Star AI Dual Inverter Split AC",
+    "price": 46990,
+    "description": "AI Convertible 6-in-1 cooling, VIRAAT mode, ADC safety sensors, and Ocean Black anti-corrosive copper condenser.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/72.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Flipkart",
+    "stock": 5,
+    "discount": 40,
+    "numOfReviews": 7189,
+    "sold": 93,
+    "specifications": {
+      "Capacity": "1.5 Ton",
+      "Energy Rating": "5 Star",
+      "Condenser": "100% Copper"
+    }
+  },
+  {
+    "name": "Samsung 236L 3 Star Frost Free Double Door Refrigerator",
+    "price": 26490,
+    "description": "Digital Inverter Compressor, Convertible Freezer, All-Around Cooling, and stabilizer-free operation.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/73.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Flipkart",
+    "stock": 30,
+    "discount": 5,
+    "numOfReviews": 5454,
+    "sold": 2651,
+    "specifications": {
+      "Capacity": "236 Litres",
+      "Type": "Frost Free Double Door",
+      "Energy Rating": "3 Star"
+    }
+  },
+  {
+    "name": "Bosch 8 kg 5 Star Fully Automatic Front Load Washing Machine",
+    "price": 34990,
+    "description": "EcoSilence Drive brushless motor, Anti-Tangle feature, built-in heater, and Hygiene Steam wash.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/74.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Amazon",
+    "stock": 35,
+    "discount": 12,
+    "numOfReviews": 6736,
+    "sold": 2752,
+    "specifications": {
+      "Capacity": "8 kg",
+      "Load Type": "Front Load",
+      "Spin Speed": "1400 RPM"
+    }
+  },
+  {
+    "name": "Philips Air Fryer HD9252/90 (4.1L)",
+    "price": 8499,
+    "description": "Rapid Air technology, digital touch screen with 7 presets, keep-warm function, dishwasher-safe basket.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/75.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Reliance Digital",
+    "stock": 38,
+    "discount": 8,
+    "numOfReviews": 3188,
+    "sold": 3524,
+    "specifications": {
+      "Capacity": "4.1 Litres",
+      "Power": "1400W",
+      "Controls": "Digital Touch"
+    }
+  },
+  {
+    "name": "Dyson V8 Absolute Cord-Free Vacuum Cleaner",
+    "price": 31900,
+    "description": "Up to 40 minutes fade-free suction, de-tangling Motorbar cleaner head, whole-machine HEPA filtration.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/76.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Reliance Digital",
+    "stock": 42,
+    "discount": 30,
+    "numOfReviews": 4975,
+    "sold": 3406,
+    "specifications": {
+      "Runtime": "40 Minutes",
+      "Filtration": "Advanced HEPA",
+      "Type": "Cordless Stick"
+    }
+  },
+  {
+    "name": "Atomberg Renesa 1200mm BLDC Ceiling Fan",
+    "price": 3699,
+    "description": "Super energy-efficient 28W BLDC motor, smart remote control with boost and sleep modes, LED speed indicator.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/77.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Amazon",
+    "stock": 21,
+    "discount": 10,
+    "numOfReviews": 7088,
+    "sold": 4831,
+    "specifications": {
+      "Sweep Size": "1200 mm",
+      "Power Consumption": "28W BLDC",
+      "Control": "IR Remote"
+    }
+  },
+  {
+    "name": "Kent Grand+ RO+UV+UF Water Purifier",
+    "price": 16499,
+    "description": "8L storage tank, Zero Water Wastage technology, TDS controller, and UV LED disinfection in storage tank.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/78.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Croma",
+    "stock": 31,
+    "discount": 20,
+    "numOfReviews": 3546,
+    "sold": 4267,
+    "specifications": {
+      "Purification": "RO + UV + UF + TDS",
+      "Storage": "8 Litres",
+      "Input": "Borewell / Municipal"
+    }
+  },
+  {
+    "name": "IFB 30L Convection Microwave Oven",
+    "price": 14990,
+    "description": "30-litre capacity for large families, 101 auto-cook menus, stainless steel cavity, rotisserie, and steam clean.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/79.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Reliance Digital",
+    "stock": 45,
+    "discount": 5,
+    "numOfReviews": 4694,
+    "sold": 4302,
+    "specifications": {
+      "Capacity": "30 Litres",
+      "Type": "Convection",
+      "Auto Cook Menus": "101"
+    }
+  },
+  {
+    "name": "Prestige Iris Plus 750W Mixer Grinder",
+    "price": 3199,
+    "description": "750W heavy-duty motor with 3 stainless steel jars and 1 translucent juicer jar with overload protection.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/80.jpg"
+      }
+    ],
+    "category": "Home Appliances",
+    "seller": "Croma",
+    "stock": 18,
+    "discount": 35,
+    "numOfReviews": 5130,
+    "sold": 1920,
+    "specifications": {
+      "Power": "750 Watts",
+      "Jars": "4 Jars",
+      "Warranty": "2 Years"
+    }
+  },
+  {
+    "name": "Levi's Men's 511 Slim Fit Jeans",
+    "price": 2799,
+    "description": "Classic mid-rise slim fit stretch denim jeans in dark indigo wash with 5-pocket styling.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/81.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Ajio",
+    "stock": 4,
+    "discount": 0,
+    "numOfReviews": 4056,
+    "sold": 3972,
+    "specifications": {
+      "Fit": "Slim Fit",
+      "Fabric": "98% Cotton, 2% Elastane",
+      "Wash": "Dark Indigo"
+    }
+  },
+  {
+    "name": "Allen Solly Men's Regular Fit Polo T-Shirt",
+    "price": 1049,
+    "description": "Breathable cotton pique polo collar t-shirt with ribbed cuffs and embroidered brand emblem.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/82.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Myntra",
+    "stock": 29,
+    "discount": 35,
+    "numOfReviews": 3230,
+    "sold": 3225,
+    "specifications": {
+      "Material": "100% Cotton Pique",
+      "Fit": "Regular Fit",
+      "Sleeve": "Half Sleeve"
+    }
+  },
+  {
+    "name": "Biba Women's Printed Cotton Anarkali Kurta Set",
+    "price": 2499,
+    "description": "Ethnic straight-flared cotton kurta paired with matching palazzo pants and printed dupatta.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/83.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Flipkart",
+    "stock": 18,
+    "discount": 8,
+    "numOfReviews": 135,
+    "sold": 953,
+    "specifications": {
+      "Fabric": "Pure Cotton",
+      "Set Includes": "Kurta, Palazzo, Dupatta",
+      "Occasion": "Festive / Casual"
+    }
+  },
+  {
+    "name": "Woodland Men's Camel Leather Casual Shoes",
+    "price": 3295,
+    "description": "Genuine nubuck leather upper with rugged thermoplastic rubber sole for all-day outdoor durability.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/84.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Flipkart",
+    "stock": 14,
+    "discount": 40,
+    "numOfReviews": 7656,
+    "sold": 491,
+    "specifications": {
+      "Upper Material": "Genuine Nubuck Leather",
+      "Sole": "TPR",
+      "Closure": "Lace-Up"
+    }
+  },
+  {
+    "name": "Fastrack Analog Black Dial Men's Watch",
+    "price": 2195,
+    "description": "Contemporary stainless steel strap watch with mineral glass protection and 50m water resistance.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/85.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Ajio",
+    "stock": 32,
+    "discount": 8,
+    "numOfReviews": 7657,
+    "sold": 4431,
+    "specifications": {
+      "Movement": "Quartz",
+      "Strap": "Stainless Steel",
+      "Water Resistance": "50 Meters"
+    }
+  },
+  {
+    "name": "Lavie Women's Horse Tote Handbag",
+    "price": 1699,
+    "description": "Spacious faux leather structured tote bag with dual shoulder straps, top zip closure, and inner organizer pockets.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/86.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Amazon",
+    "stock": 42,
+    "discount": 40,
+    "numOfReviews": 8315,
+    "sold": 3575,
+    "specifications": {
+      "Material": "Faux Leather",
+      "Compartments": "2 Main + 3 Inner",
+      "Closure": "Zip"
+    }
+  },
+  {
+    "name": "U.S. Polo Assn. Men's Casual Checked Shirt",
+    "price": 1899,
+    "description": "100% cotton yarn-dyed twill casual shirt with button-down collar and curved hemline.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/87.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Flipkart",
+    "stock": 50,
+    "discount": 20,
+    "numOfReviews": 7418,
+    "sold": 2203,
+    "specifications": {
+      "Fabric": "100% Cotton",
+      "Pattern": "Checked",
+      "Fit": "Tailored Fit"
+    }
+  },
+  {
+    "name": "Ray-Ban Aviator Classic Sunglasses",
+    "price": 7590,
+    "description": "Iconic gold metal frame with crystal green G-15 UV400 protective lenses.",
+    "ratings": 4.5,
+    "images": [
+      {
+        "image": "/images/products/88.jpg"
+      }
+    ],
+    "category": "Fashion",
+    "seller": "Ajio",
+    "stock": 36,
+    "discount": 20,
+    "numOfReviews": 3964,
+    "sold": 2329,
+    "specifications": {
+      "Frame": "Metal Gold",
+      "Lens": "Crystal Green G-15",
+      "UV Protection": "100% UV400"
+    }
+  },
+  {
+    "name": "Atomic Habits by James Clear",
+    "price": 499,
+    "description": "An easy and proven way to build good habits and break bad ones using tiny, incremental daily changes.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/89.jpg"
+      }
+    ],
+    "category": "Books",
+    "seller": "Ebay",
+    "stock": 48,
+    "discount": 12,
+    "numOfReviews": 3886,
+    "sold": 2305,
+    "specifications": {
+      "Format": "Paperback",
+      "Pages": "320",
+      "Language": "English"
+    }
+  },
+  {
+    "name": "The Psychology of Money by Morgan Housel",
+    "price": 349,
+    "description": "Timeless lessons on wealth, greed, and happiness told through 19 short stories exploring financial behavior.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/90.jpg"
+      }
+    ],
+    "category": "Books",
+    "seller": "Tata CLiQ",
+    "stock": 37,
+    "discount": 5,
+    "numOfReviews": 2312,
+    "sold": 1315,
+    "specifications": {
+      "Format": "Paperback",
+      "Pages": "252",
+      "Language": "English"
+    }
+  },
+  {
+    "name": "Ikigai: The Japanese Secret to a Long and Happy Life",
+    "price": 399,
+    "description": "Insights from Okinawa's centenarians on finding purpose, joy, and mindfulness in everyday routines.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/91.jpg"
+      }
+    ],
+    "category": "Books",
+    "seller": "Flipkart",
+    "stock": 47,
+    "discount": 8,
+    "numOfReviews": 3550,
+    "sold": 606,
+    "specifications": {
+      "Format": "Hardcover",
+      "Pages": "208",
+      "Language": "English"
+    }
+  },
+  {
+    "name": "Clean Code by Robert C. Martin",
+    "price": 2499,
+    "description": "A handbook of agile software craftsmanship covering principles, patterns, and practices of writing clean code.",
+    "ratings": 4.8,
+    "images": [
+      {
+        "image": "/images/products/92.jpg"
+      }
+    ],
+    "category": "Books",
+    "seller": "Ebay",
+    "stock": 24,
+    "discount": 25,
+    "numOfReviews": 7678,
+    "sold": 3486,
+    "specifications": {
+      "Format": "Paperback",
+      "Pages": "464",
+      "Topic": "Software Engineering"
+    }
+  },
+  {
+    "name": "Sapiens: A Brief History of Humankind",
+    "price": 499,
+    "description": "Yuval Noah Harari's sweeping narrative of humanity's creation and evolution from the Stone Age to the 21st century.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/93.jpg"
+      }
+    ],
+    "category": "Books",
+    "seller": "Amazon",
+    "stock": 29,
+    "discount": 18,
+    "numOfReviews": 365,
+    "sold": 4796,
+    "specifications": {
+      "Format": "Paperback",
+      "Pages": "512",
+      "Genre": "History / Anthropology"
+    }
+  },
+  {
+    "name": "Designing Data-Intensive Applications",
+    "price": 3299,
+    "description": "Martin Kleppmann's comprehensive guide to the big ideas behind reliable, scalable, and maintainable systems.",
+    "ratings": 5,
+    "images": [
+      {
+        "image": "/images/products/94.jpg"
+      }
+    ],
+    "category": "Books",
+    "seller": "Ebay",
+    "stock": 3,
+    "discount": 15,
+    "numOfReviews": 4937,
+    "sold": 3274,
+    "specifications": {
+      "Format": "Paperback",
+      "Pages": "616",
+      "Topic": "Distributed Systems"
+    }
+  },
+  {
+    "name": "Minimalist 10% Niacinamide Face Serum (30ml)",
+    "price": 599,
+    "description": "Daily face serum with Zinc PCA to balance sebum, reduce blemishes, and improve skin barrier texture.",
+    "ratings": 4.3,
+    "images": [
+      {
+        "image": "/images/products/95.jpg"
+      }
+    ],
+    "category": "Beauty & Personal Care",
+    "seller": "Ebay",
+    "stock": 34,
+    "discount": 10,
+    "numOfReviews": 4516,
+    "sold": 3650,
+    "specifications": {
+      "Volume": "30 ml",
+      "Key Active": "10% Niacinamide + Zinc",
+      "Skin Type": "All Skin Types"
+    }
+  },
+  {
+    "name": "Philips BT3231/15 Smart Beard Trimmer",
+    "price": 1799,
+    "description": "Lift & Trim system for 30% faster trimming, titanium-coated blades, 60 minutes cordless runtime.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/96.jpg"
+      }
+    ],
+    "category": "Beauty & Personal Care",
+    "seller": "Ebay",
+    "stock": 27,
+    "discount": 15,
+    "numOfReviews": 6669,
+    "sold": 1432,
+    "specifications": {
+      "Runtime": "60 Minutes",
+      "Length Settings": "20 (0.5mm - 10mm)",
+      "Blades": "Self-Sharpening Titanium"
+    }
+  },
+  {
+    "name": "La Shield Fisico Matte Sunscreen Gel SPF 50+",
+    "price": 649,
+    "description": "100% mineral sunscreen with PA+++ protection, water-resistant, non-comedogenic, and dermatologist tested.",
+    "ratings": 4.2,
+    "images": [
+      {
+        "image": "/images/products/97.jpg"
+      }
+    ],
+    "category": "Beauty & Personal Care",
+    "seller": "Ebay",
+    "stock": 42,
+    "discount": 25,
+    "numOfReviews": 486,
+    "sold": 3307,
+    "specifications": {
+      "SPF": "50+ PA+++",
+      "Weight": "50 g",
+      "Finish": "Matte"
+    }
+  },
+  {
+    "name": "Forest Essentials Delicate Facial Cleanser Kashmiri Saffron",
+    "price": 1295,
+    "description": "Ayurvedic soap-free herbal cleanser infused with pure Kashmiri saffron and neem to gently purify skin.",
+    "ratings": 4,
+    "images": [
+      {
+        "image": "/images/products/98.jpg"
+      }
+    ],
+    "category": "Beauty & Personal Care",
+    "seller": "Amazon",
+    "stock": 44,
+    "discount": 18,
+    "numOfReviews": 2268,
+    "sold": 3862,
+    "specifications": {
+      "Volume": "200 ml",
+      "Key Ingredients": "Kashmiri Saffron & Neem",
+      "Formulation": "Paraben & Sulphate Free"
+    }
+  },
+  {
+    "name": "Dyson Supersonic Hair Dryer",
+    "price": 36900,
+    "description": "Fast drying with no extreme heat, intelligent heat control, magnetic styling attachments, and Air Multiplier tech.",
+    "ratings": 3.5,
+    "images": [
+      {
+        "image": "/images/products/99.jpg"
+      }
+    ],
+    "category": "Beauty & Personal Care",
+    "seller": "Flipkart",
+    "stock": 19,
+    "discount": 18,
+    "numOfReviews": 5408,
+    "sold": 1813,
+    "specifications": {
+      "Power": "1600W",
+      "Heat Settings": "4 Precise Settings",
+      "Attachments": "5 Magnetic"
+    }
+  },
+  {
+    "name": "OnePlus 12 5G (Flowy Emerald, 16GB RAM, 512GB)",
+    "price": 69999,
+    "description": "4th-Gen Hasselblad Camera for Mobile, Snapdragon 8 Gen 3, 2K 120Hz ProXDR Display with Aqua Touch.",
+    "ratings": 4.7,
+    "images": [
+      {
+        "image": "/images/products/100.jpg"
+      }
+    ],
+    "category": "Mobile Phones",
+    "seller": "Reliance Digital",
+    "stock": 24,
+    "discount": 18,
+    "numOfReviews": 4603,
+    "sold": 3533,
+    "specifications": {
+      "Network": "5G",
+      "RAM / Storage": "16 GB / 512 GB",
+      "Camera": "Hasselblad Triple"
+    }
+  }
+]
